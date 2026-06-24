@@ -1,0 +1,29 @@
+You create a large program.
+After some days it becomes a nightmare to maintain. 
+You can't easily find out easily find out which part is casing the problem.
+
+Most of the problems can be solved easily by using functional programming concepts.
+
+Haskell is the only prgramming language that enforces all the concepts of functional programming strictly and doesn't allow you to write your program in a non functional way.
+
+It achieves this by
+
+Making all variables immutable by default that is it's value cannot be changed after initialisation.
+It doesn't allow loops which is an inevitable part of popular languages. The reason is that is that value of the loop variable changes and the developer can make a mistake that.
+The same functionality is achived by using recursion.
+The code can be split into multiple small functions which are easier to maintain and can be reused and combined to make bigger functions.
+For the same input the function should always give the same output.
+
+Your telephone, electricity, water ,sewage bills usually a concept of slabs. This can be stored in a table and give a form for the user to change it. The software never needs to be rewritten.
+
+These concepts are called pure functions.
+
+But 100% purity cannot be achieved because
+
+We need to use time which is constantly changing
+We need to use a file
+We need to use a datqbae
+
+
+The impure part of the program should be kept to a minimum
+Haskell allows this by using monads
